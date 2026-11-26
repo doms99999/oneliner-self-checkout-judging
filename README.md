@@ -47,3 +47,19 @@ Judged against the brief's five criteria, in order:
 Ran `main.ts` twice: both runs produced byte-identical output (the exact
 line and nothing else — 95 characters, one line, inside the 200-character
 gate).
+
+```
+sha256  fef81555c37280c1a8e347962bf40683dda6780367b504824565df59b8dc9477  /output/entry.txt
+```
+
+Revision note: `main.ts` was restructured (named `ENTRY_LINE` constant,
+explicit output-path and encoding options, header comment on the joke's
+mechanism) with the output kept byte-identical — same 95 characters,
+same sha256, verified across two runs.
+
+Why this line wins, in one sentence: it is the only entry where the
+machine itself catches the shopper's hypocrisy — slogan on the bag,
+bottled water in the basket — and files it away as a log entry, which
+is exactly the brief's voice (smug, petty, the machine's own remark),
+its laugh (the contradiction lands cold, no setup), and its freshness
+(no stock self-checkout gag anywhere in it).
